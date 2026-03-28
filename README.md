@@ -1,1 +1,1 @@
-# server_tutorial
+# server_wiki
